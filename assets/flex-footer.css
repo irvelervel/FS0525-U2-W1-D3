@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+  height: 350px;
+  border: 1px solid black;
+  /* lo rendo un display flex in modo da ridistribuire facilmente lo spazio libero */
+  display: flex;
+  flex-direction: column;
+}
+
+/* resetto i margini a tutti i p e a tutte le ul */
+p,
+ul {
+  margin: 0;
+}
+
+#top {
+  background-color: #2ca1af;
+  color: white;
+  flex-grow: 3;
+  /* lo rendo un display-flex così centro gli elementi facilmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#middle {
+  background-color: #155c5e;
+  color: white;
+  flex-grow: 1;
+  /* lo rendo un display-flex così centro gli elementi facilmente */
+  display: flex;
+  align-items: center;
+}
+
+#middle ul {
+  display: flex;
+  justify-content: space-around;
+  flex-grow: 1;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+#middle ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+#bottom {
+  background-color: #a2d2ca;
+  flex-grow: 2;
+  /* lo rendo un display-flex così centro gli elementi facilmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
