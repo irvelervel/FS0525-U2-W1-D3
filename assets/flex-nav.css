@@ -1,0 +1,63 @@
+header {
+  background-color: orangered;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  /* mobile first: dispongo i figli incolonnati */
+  flex-direction: column;
+  text-align: center;
+}
+
+/* neutralizzo gli stili di default della lista non ordinata */
+header ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0.5em 0;
+  /* rendo la ul un contenitore flessibile a sua volta, in modo
+  da poter facilmente gestire l'orientamento degli li: incolonnati
+  da mobile e affiancati da desktop */
+  display: flex;
+  flex-direction: column;
+}
+
+header a {
+  text-decoration: none;
+  color: white;
+}
+
+header form {
+  margin-bottom: 0.5em;
+}
+
+header button {
+  background-color: white;
+  border: 1px solid white;
+  border-radius: 20px;
+  color: orangered;
+}
+
+/* stili "desktop" */
+@media screen and (min-width: 576px) {
+  /* prima cosa da fare: gli elementi non più incolonnati ma affiancati */
+  header {
+    /* ripristino la main axis sull'orizzontale */
+    flex-direction: row;
+    /* lo "spazio di manovra" viene messo al centro, spaziando gli elementi */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5em;
+  }
+
+  header form {
+    margin: 0;
+  }
+
+  header ul {
+    /* è già un contenitore flessibile, però da desktop metto la direction a row */
+    flex-direction: row;
+  }
+
+  header li {
+    /* spingiamo ogni li un po' a dx */
+    margin-right: 0.25em;
+  }
+}

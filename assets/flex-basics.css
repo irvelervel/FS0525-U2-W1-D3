@@ -1,0 +1,26 @@
+.flex-container {
+  /* impostiamo il contenitore come display: flex */
+  display: flex;
+  /* la proprietà più importante di un contenitore flessibile
+    è flex-direction, perchè definirà all'interno del parent la
+    main axis.
+    Come valore di default, flex-direction ha "row", che significa
+    impostare la main axis come l'asse ORIZZONTALE. */
+  flex-direction: row; /* sarebbe già il valore di default */
+  /* metto un bordo */
+  border: 2px dotted grey;
+  /* normalmente, in caso di mancanza di spazio disponibile gli elementi
+  figli tenderebbero a "comprimersi" per stare comunque nella stessa riga;
+  volendo adattarci però ad un mondo responsive la cosa migliore da fare
+  sarebbe modificare questo comportamento al fine di permettere agli elementi
+  di disporsi su più righe se necessario: */
+  flex-wrap: wrap;
+}
+
+.flex-container article {
+  /* tutti i flex children */
+  padding: 1em;
+  background-color: antiquewhite;
+  border: 1px solid white;
+  width: 30px;
+}
